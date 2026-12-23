@@ -31,6 +31,8 @@ Box 7 holds one or two characters. Next to it is a checkbox marked **IRA/SEP/SIM
 
 There are other codes for less common situations, such as corrective distributions and annuity payments. The IRS instructions for Forms 1099-R and 5498 list them all.
 
+You can see where box 7 sits, and try a code, on our free [1099-R form](/1099-r-form).
+
 ## Why the code matters
 
 - **Taxes:** a code **G** rollover is usually not taxable, while a code **7** distribution normally is.

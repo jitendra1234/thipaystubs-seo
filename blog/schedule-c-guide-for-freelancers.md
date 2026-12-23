@@ -9,11 +9,11 @@ If you freelance, drive for a delivery app, or run a one-person business, the IR
 
 ## Who files Schedule C
 
-You generally file Schedule C if you are a **sole proprietor**, an **independent contractor** paid on a 1099-NEC, or the owner of a **single-member LLC** that has not chosen to be taxed as a corporation. If you run more than one business, you file a separate Schedule C for each.
+You generally file Schedule C if you are a **sole proprietor**, an **independent contractor** paid on a 1099-NEC, or the owner of a **single-member LLC** that has not chosen to be taxed as a corporation. If you run more than one business, you file a separate Schedule C for each. You can follow along with our free [Schedule C form](/schedule-c-form).
 
 ## How Schedule C is laid out
 
-**The top section (A–J)** describes the business: what you do, a six-digit business code, your business name and EIN if you have one, your accounting method (most small businesses use cash), and whether you materially participated.
+**The top section (A–J)** describes the business: what you do, a six-digit business code, your business name and EIN if you have one (you apply for one with [Form SS-4](/ss-4-form)), your accounting method (most small businesses use cash), and whether you materially participated.
 
 **Part I, income:**
 
@@ -56,6 +56,7 @@ Maria is a freelance graphic designer.
 - **Income tax:** the net profit goes to [Schedule 1](/schedule-1-form), line 3, and then to Form 1040.
 - **Self-employment tax:** if your net earnings are $400 or more, you also file Schedule SE. Self-employment tax covers Social Security and Medicare at a combined 15.3% on 92.35% of net earnings, with the Social Security part capped at the yearly wage base. Half of it is deductible on Schedule 1, line 15.
 - **Estimated taxes:** with no employer withholding, most self-employed people pay quarterly with [Form 1040-ES](/1040-es-form) to avoid underpayment penalties.
+- **More time to file:** [Form 4868](/4868-form) gives you an automatic extension to file your return, but not to pay the tax you owe.
 - **QBI deduction:** many sole proprietors can also deduct up to 20% of qualified business income using Form 8995.
 
 ## Fill in Schedule C for free

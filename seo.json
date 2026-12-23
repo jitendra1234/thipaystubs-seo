@@ -149,18 +149,46 @@
     "nec1099": {
       "url": "/1099-nec-form",
       "title": "1099-NEC Form 2026 | Online 1099-NEC Generator",
-      "description": "Prepare 1099-NEC forms for your contractors online. Enter payer, recipient and compensation details, preview your 2026 1099-NEC free and download a PDF.",
+      "description": "Prepare a 2026 1099-NEC for each contractor online. Preview free and download a PDF. See the new $2,000 threshold, due date and how to fill it out.",
       "h1": "1099-NEC form generator",
       "content": {
         "heading": "Online 1099-NEC generator",
         "paragraphs": [
           "Prepare a 1099-NEC form online for independent contractors and other nonemployees. Enter the payer and recipient details and the nonemployee compensation for the year, and the 1099-NEC preview fills in each box for you.",
+          "Who needs a 1099-NEC for 2026: the general reporting threshold went up from $600 to $2,000 for payments made in 2026. If your business paid a contractor $2,000 or more for services during the year, you generally file a 1099-NEC. You also file one if you withheld any federal income tax under the backup withholding rules, whatever the amount.",
+          "1099-NEC due date: send the contractor their copy and file with the IRS by January 31. For 2026 payments that day is a Sunday, so the deadline moves to Monday, February 1, 2027. It is the same for paper and electronic filing.",
+          "The IRS also changed the form for 2026: nonemployee compensation is now box 1a, and new boxes were added for details such as cash tips. Check the current IRS form before you file.",
           "Tax forms from Thi Pay Stubs are sample documents for your records and planning. File official forms with the IRS or SSA using the official versions or an authorized e-file provider."
         ],
+        "steps": {
+          "heading": "How to fill out a 1099-NEC",
+          "items": [
+            {
+              "title": "Collect a Form W-9",
+              "text": "Ask the contractor for a completed W-9 before you pay them. It gives you their legal name, address and taxpayer identification number."
+            },
+            {
+              "title": "Add up what you paid",
+              "text": "Total the payments for services made during the calendar year. Leave out payments by credit card or through a third-party network, which are reported on Form 1099-K."
+            },
+            {
+              "title": "Enter payer and recipient details",
+              "text": "Add your business name, address and TIN, then the contractor's details from their W-9."
+            },
+            {
+              "title": "Enter the amounts",
+              "text": "Put the total in nonemployee compensation, and any backup withholding in box 4. Add state information if your state needs it."
+            },
+            {
+              "title": "Check and download",
+              "text": "Review the live preview and download the PDF for your records."
+            }
+          ]
+        },
         "faqs": [
           {
             "question": "What is Form 1099-NEC used for?",
-            "answer": "Form 1099-NEC reports nonemployee compensation, such as payments to independent contractors, for the tax year. Check the IRS instructions for the reporting threshold that applies to your year."
+            "answer": "Form 1099-NEC reports nonemployee compensation, such as payments to independent contractors. For payments made in 2026, the general threshold is $2,000 or more in the year."
           },
           {
             "question": "What is the difference between 1099-NEC and 1099-MISC?",
@@ -169,6 +197,18 @@
           {
             "question": "Can I download the 1099-NEC as a PDF?",
             "answer": "Yes. Preview it free, then download your 1099-NEC form as a PDF after checkout."
+          },
+          {
+            "question": "What is the 1099-NEC threshold for 2026?",
+            "answer": "$2,000. It was $600 for payments made in 2025 and earlier. From 2027 the amount may be adjusted for inflation."
+          },
+          {
+            "question": "When is the 1099-NEC due for 2026?",
+            "answer": "February 1, 2027, for both the contractor's copy and the IRS copy, because January 31, 2027 is a Sunday."
+          },
+          {
+            "question": "Does a contractor paid less than $2,000 still owe tax?",
+            "answer": "Yes. The threshold only decides whether the payer files a 1099-NEC. Contractors report all of their self-employment income, usually on Schedule C."
           }
         ]
       }
@@ -225,8 +265,8 @@
     },
     "templates": {
       "url": "/paystubs-templates",
-      "title": "Paycheck Stub & Payroll Check Templates | Free Preview",
-      "description": "Browse 7 paycheck stub and payroll check templates. Preview free, fill in online with automatic taxes, and get your first 2 pay stubs free.",
+      "title": "Paycheck Stub Templates & Samples | Payroll Check Stubs",
+      "description": "See sample paycheck stubs in 7 templates. Pick a payroll check stub template, fill it in online with automatic taxes, and get your first 2 free.",
       "h1": "Paycheck stub",
       "h1Highlight": "templates",
       "content": {
@@ -289,15 +329,43 @@
     },
     "w2": {
       "url": "/w2-form",
-      "title": "W-2 Form Generator | Create a W-2 Online for 2026",
-      "description": "Create W-2 forms online for your employees with our W-2 form generator. Enter wages and withholding, preview the form free, and download it as a PDF.",
+      "title": "W-2 Form Generator 2026 | Create a W-2 Online",
+      "description": "Create a 2026 W-2 form online for each employee. Fill in every box, preview free and download a PDF. Plus W-2 due dates and what changed for 2026.",
       "h1": "W-2 form generator",
       "content": {
         "heading": "Create a W-2 online with our W-2 form generator",
         "paragraphs": [
           "Use the W-2 form generator to create a W-2 for each employee. Enter the employer and employee details, wages, tips and the federal, Social Security, Medicare and state withholding, and the W-2 preview fills in each box as you type.",
+          "A W-2 shows what an employee earned in the year and what was withheld. Boxes 1 and 2 cover federal taxable wages and income tax, boxes 3 to 6 cover Social Security and Medicare, box 12 lists coded items such as 401(k) contributions (code D), and boxes 15 to 20 cover state and local tax. Boxes 1, 3 and 5 are often different: traditional 401(k) contributions, for example, lower box 1 but not boxes 3 and 5.",
+          "W-2 due date: for the 2026 tax year, employers must give W-2s to employees and file them with the Social Security Administration by February 1, 2027, because January 31 falls on a Sunday. The date is the same for paper and electronic filing.",
+          "What is new on the 2026 W-2: the IRS split box 14 into 14a (Other) and 14b (Treasury Tipped Occupation Codes), and added box 12 codes TP for reported cash tips, TT for qualified overtime and TA for employer contributions to a Trump account.",
           "Tax forms from Thi Pay Stubs are sample documents for your records and planning. File official forms with the IRS or SSA using the official versions or an authorized e-file provider."
         ],
+        "steps": {
+          "heading": "How to fill out a W-2",
+          "items": [
+            {
+              "title": "Gather the year-end payroll totals",
+              "text": "Use the year-to-date figures from the last pay stub of the year, plus the employee's name, address and Social Security number."
+            },
+            {
+              "title": "Enter the employer details",
+              "text": "Add the business name, address, EIN and state ID number."
+            },
+            {
+              "title": "Fill in wages and taxes",
+              "text": "Enter federal wages and withholding in boxes 1 and 2, then Social Security and Medicare in boxes 3 to 6. For 2026, box 3 plus box 7 cannot be more than $184,500."
+            },
+            {
+              "title": "Add codes, state and local amounts",
+              "text": "Enter retirement and benefit amounts in box 12 with the right code, tick any box 13 items that apply, and complete boxes 15 to 20."
+            },
+            {
+              "title": "Check and download",
+              "text": "Compare the preview with your payroll records and Forms 941, then download the PDF."
+            }
+          ]
+        },
         "faqs": [
           {
             "question": "How do I make a W-2 for an employee?",
@@ -310,6 +378,22 @@
           {
             "question": "Do I also need a W-3?",
             "answer": "Yes. When you file paper W-2s, the W-3 transmittal summarizes them. You can prepare it with our W-3 form generator."
+          },
+          {
+            "question": "When are 2026 W-2s due?",
+            "answer": "February 1, 2027, both for giving copies to employees and for filing with the Social Security Administration. January 31, 2027 is a Sunday, so the date moves to Monday."
+          },
+          {
+            "question": "Do I have to file W-2s electronically?",
+            "answer": "You must e-file if you file 10 or more information returns in the year. The count adds up your W-2s, 1099s and other information returns, not each type separately."
+          },
+          {
+            "question": "Why is box 1 lower than box 3 on a W-2?",
+            "answer": "Usually because of pre-tax retirement contributions. Traditional 401(k) contributions are left out of federal taxable wages in box 1, but they still count as Social Security wages in box 3."
+          },
+          {
+            "question": "What is the penalty for filing a W-2 late?",
+            "answer": "For 2026 forms, the IRS lists $60 per form if filed correctly within 30 days of the due date, $130 if filed by August 1, and $340 after that. Reasonable cause exceptions can apply."
           }
         ]
       }

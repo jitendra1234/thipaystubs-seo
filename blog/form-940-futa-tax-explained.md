@@ -20,6 +20,8 @@ Most employers must file Form 940 if, in the current or previous year, either:
 
 Household employers (for example, paying a nanny) and agricultural employers have different thresholds, and household employers usually report FUTA on Schedule H with their personal return instead.
 
+You need an EIN to file. If your business does not have one yet, apply with [Form SS-4](/ss-4-form); our [EIN guide](/blog/how-to-get-an-ein-form-ss-4) explains how.
+
 ## How FUTA tax is calculated
 
 The FUTA rate is **6.0%** on the first **$7,000** paid to each employee in the year. That $7,000 is called the FUTA wage base.
