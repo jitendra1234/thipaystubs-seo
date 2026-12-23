@@ -157,7 +157,7 @@
           "Prepare a 1099-NEC form online for independent contractors and other nonemployees. Enter the payer and recipient details and the nonemployee compensation for the year, and the 1099-NEC preview fills in each box for you.",
           "Who needs a 1099-NEC for 2026: the general reporting threshold went up from $600 to $2,000 for payments made in 2026. If your business paid a contractor $2,000 or more for services during the year, you generally file a 1099-NEC. You also file one if you withheld any federal income tax under the backup withholding rules, whatever the amount.",
           "1099-NEC due date: send the contractor their copy and file with the IRS by January 31. For 2026 payments that day is a Sunday, so the deadline moves to Monday, February 1, 2027. It is the same for paper and electronic filing.",
-          "The IRS also changed the form for 2026: nonemployee compensation is now box 1a, and new boxes were added for details such as cash tips. Check the current IRS form before you file.",
+          "The IRS also changed the form for 2026: nonemployee compensation is now box 1a, with new boxes 1b for cash tips, 1c for Treasury Tipped Occupation Codes and 1d for overtime compensation. The tips and overtime amounts are also included in box 1a. Our generator uses the 2026 boxes when the tax year is 2026.",
           "Tax forms from Thi Pay Stubs are sample documents for your records and planning. File official forms with the IRS or SSA using the official versions or an authorized e-file provider."
         ],
         "steps": {
@@ -177,7 +177,7 @@
             },
             {
               "title": "Enter the amounts",
-              "text": "Put the total in nonemployee compensation, and any backup withholding in box 4. Add state information if your state needs it."
+              "text": "Put the total in box 1a, any cash tips or qualified overtime it includes in boxes 1b to 1d, and any backup withholding in box 4. Add state information if your state needs it."
             },
             {
               "title": "Check and download",
@@ -338,7 +338,7 @@
           "Use the W-2 form generator to create a W-2 for each employee. Enter the employer and employee details, wages, tips and the federal, Social Security, Medicare and state withholding, and the W-2 preview fills in each box as you type.",
           "A W-2 shows what an employee earned in the year and what was withheld. Boxes 1 and 2 cover federal taxable wages and income tax, boxes 3 to 6 cover Social Security and Medicare, box 12 lists coded items such as 401(k) contributions (code D), and boxes 15 to 20 cover state and local tax. Boxes 1, 3 and 5 are often different: traditional 401(k) contributions, for example, lower box 1 but not boxes 3 and 5.",
           "W-2 due date: for the 2026 tax year, employers must give W-2s to employees and file them with the Social Security Administration by February 1, 2027, because January 31 falls on a Sunday. The date is the same for paper and electronic filing.",
-          "What is new on the 2026 W-2: the IRS split box 14 into 14a (Other) and 14b (Treasury Tipped Occupation Codes), and added box 12 codes TP for reported cash tips, TT for qualified overtime and TA for employer contributions to a Trump account.",
+          "What is new on the 2026 W-2: the IRS split box 14 into 14a (Other) and 14b (Treasury Tipped Occupation Codes), and added box 12 codes TP for reported cash tips, TT for qualified overtime and TA for employer contributions to a Trump account. Our generator uses the 2026 layout when the tax year is 2026.",
           "Tax forms from Thi Pay Stubs are sample documents for your records and planning. File official forms with the IRS or SSA using the official versions or an authorized e-file provider."
         ],
         "steps": {
