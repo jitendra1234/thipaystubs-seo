@@ -125,13 +125,16 @@
     },
     "misc1099": {
       "url": "/1099-misc-form",
-      "title": "1099-MISC Form Generator | Create a 1099-MISC Online 2026",
-      "description": "Create 1099-MISC forms online for rents, prizes and other miscellaneous income. Enter payer and recipient details, preview the form free and download a PDF.",
+      "title": "1099-MISC Form 2026 | Online 1099-MISC Generator",
+      "description": "Prepare a 2026 1099-MISC for rents, royalties, prizes and other income. Preview free and download a PDF. See the new $2,000 threshold and due dates.",
       "h1": "1099-MISC form generator",
       "content": {
         "heading": "Create a 1099-MISC form online",
         "paragraphs": [
           "Use our 1099-MISC form generator to prepare a 1099-MISC for rents, prizes and awards, and other miscellaneous income. Enter the payer and recipient information and the amounts, and the form preview updates live.",
+          "Who needs a 1099-MISC for 2026: for payments made in 2026, the threshold for rents, prizes and awards, medical payments and most other income went up from $600 to $2,000. Royalties are still reported from $10, and gross proceeds paid to an attorney from $600.",
+          "1099-MISC due dates: recipients generally get their copy by January 31, which moves to Monday, February 1, 2027 because the 31st is a Sunday. The IRS copy is due March 1, 2027 on paper or March 31, 2027 if you file electronically.",
+          "The IRS added boxes to the form for 2026: 13a for cash tips, 13b for Treasury Tipped Occupation Codes and 14 for overtime compensation. The tips and overtime amounts are also included in box 3. Our generator shows these boxes when the tax year is 2026.",
           "Tax forms from Thi Pay Stubs are sample documents for your records and planning. File official forms with the IRS or SSA using the official versions or an authorized e-file provider."
         ],
         "faqs": [
@@ -142,6 +145,14 @@
           {
             "question": "Is the 1099-MISC generator free?",
             "answer": "The preview is free. Downloading the finished 1099-MISC PDF is priced the same as a single pay stub."
+          },
+          {
+            "question": "What is the 1099-MISC threshold for 2026?",
+            "answer": "$2,000 for rents, prizes and awards, medical payments and most other income paid in 2026. Royalties stay at $10, and gross proceeds paid to an attorney stay at $600."
+          },
+          {
+            "question": "When is the 1099-MISC due for 2026?",
+            "answer": "The recipient copy is generally due February 1, 2027. The IRS copy is due March 1, 2027 on paper, or March 31, 2027 if you file electronically."
           }
         ]
       }
