@@ -487,7 +487,7 @@
     "home": {
       "url": "/",
       "title": "Check Stub Maker & Pay Stub Generator | First 2 Free",
-      "description": "Check stub maker for 2026: first 2 pay stubs free, then $1.99. Accurate federal and state taxes for all 50 states and an instant PDF download.",
+      "description": "Check stub maker for 2026 and 2027: first 2 pay stubs free, then $1.99. Accurate federal and state taxes for all 50 states and an instant PDF download.",
       "h1": "Check stub maker & pay stub generator,",
       "h1Highlight": "done right every pay period.",
       "content": {
@@ -503,7 +503,7 @@
           },
           {
             "question": "What does the check stub generator calculate?",
-            "answer": "Federal income tax withholding (IRS Publication 15-T), Social Security, Medicare and state income tax for all 50 states, plus state-specific payroll taxes such as California SDI and local taxes where a state has them, using 2026 rates."
+            "answer": "Federal income tax withholding (IRS Publication 15-T), Social Security, Medicare and state income tax for all 50 states, plus state-specific payroll taxes such as California SDI and local taxes where a state has them, using 2026 or 2027 rates based on the pay date."
           },
           {
             "question": "How long does it take to create check stubs?",
@@ -978,9 +978,9 @@
   },
   "statePages": {
     "_help": "{state} is replaced with the state name, e.g. \"Texas\".",
-    "title": "{state} Salary & Paycheck Calculator 2026 | Free",
-    "descriptionWithIncomeTax": "Free {state} salary and paycheck calculator for 2026. Enter hourly pay or a yearly salary to see take-home pay after federal, FICA and state tax.",
-    "descriptionNoIncomeTax": "Free {state} salary and paycheck calculator for 2026. Enter hourly pay or a yearly salary to see take-home pay ({state} has no state income tax).",
+    "title": "{state} Salary & Paycheck Calculator 2027 | Free",
+    "descriptionWithIncomeTax": "Free {state} salary and paycheck calculator for 2027. Enter hourly pay or a yearly salary to see take-home pay after federal, FICA and state tax.",
+    "descriptionNoIncomeTax": "Free {state} salary and paycheck calculator for 2027. Enter hourly pay or a yearly salary to see take-home pay ({state} has no state income tax).",
     "h1": "{state} Paycheck & Salary Calculator"
   }
 }
