@@ -52,6 +52,6 @@ Most states allow electronic pay stubs as long as employees can view and print t
 
 ## Make a complete pay stub in minutes
 
-[Thi Pay Stubs](/create-pay-stub) includes all of the items above on every template: separate tax lines for all 50 states, year-to-date totals, the last four SSN digits only, and regular and overtime hours. Preview it for free and download a PDF once it looks right. Your first two pay stubs are free. New to payroll? Start with our guide on [how to calculate net pay](/blog/how-to-calculate-net-pay).
+[Thi Pay Stubs](/create-pay-stub) includes all of the items above on every template: separate tax lines for all 50 states, year-to-date totals, the last four SSN digits only, and regular and overtime hours. Preview it for free and download a PDF once it looks right. Your first two pay stubs are free. You can also download a [free blank pay stub template](/paystubs-templates) for Excel, Word or PDF. New to payroll? Start with our guide on [how to calculate net pay](/blog/how-to-calculate-net-pay).
 
 *This article is general information, not legal advice. For your specific situation, check your state's labor department or speak with an employment attorney.*

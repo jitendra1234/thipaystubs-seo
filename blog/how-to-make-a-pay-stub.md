@@ -47,7 +47,7 @@ Take gross pay, subtract all taxes and every deduction, and what is left is net 
 
 ## The faster way: use a pay stub generator
 
-Doing this by hand every payday is slow and easy to get wrong. With [Thi Pay Stubs](/create-pay-stub) you enter the company, employee and pay details once, and federal, FICA and state taxes for all 50 states are calculated as you type. You can preview the stub live, choose one of seven templates, and download a PDF. Your first two pay stubs are free.
+Doing this by hand every payday is slow and easy to get wrong. With [Thi Pay Stubs](/create-pay-stub) you enter the company, employee and pay details once, and federal, FICA and state taxes for all 50 states are calculated as you type. You can preview the stub live, choose one of seven templates, and download a PDF. Your first two pay stubs are free. Prefer to do it by hand? Download our [free blank pay stub template for Excel, Word or PDF](/paystubs-templates).
 
 ## Keep your records accurate
 
